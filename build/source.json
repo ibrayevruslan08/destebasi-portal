@@ -1,0 +1,3415 @@
+{
+"company": {
+"name": "Destebaşı Construction",
+"phones": [
+"+90 533 881 12 04",
+"+90 533 882 03 84"
+],
+"email": "info@destebasiconstruction.com",
+"web": "destebasiconstruction.com",
+"insta": "instagram.com/destebasiconstruction",
+"office": "Minareliköy, Kirli Sanayi, Naci Sk. No: 5/1, Değirmenlik, KKTC",
+"drive": "https://drive.google.com/drive/folders/1haw1zyqx4D5a0XcfpHZUQNQfB_K_hcAU",
+"pricelist": "https://drive.google.com/file/d/11BG9YAYJAVsXiqxp4Tq08i41-bSBcxIH/view",
+"updated": "2026-10-14"
+},
+"projects": [
+{
+"id": "c2",
+"name": "Çanakkale 2",
+"sub": "Apartments",
+"place": "Çanakkale, Famagusta",
+"region": "Famagusta",
+"cat": "res",
+"hero": "c2-hero",
+"coords": [
+35.125311,
+33.918815
+],
+"maps": "https://maps.app.goo.gl/SQWDuTzAEuLDwum97",
+"keys": "2027-11-30",
+"keysNote": "nov27",
+"gallery": [
+"c2-hero",
+"c2-ext2",
+"c2-street",
+"c2-terrace",
+"c2-alt",
+"c2-aerial",
+"c2-poster"
+],
+"interiors": [
+"c1-salon",
+"c1-ph-salon"
+],
+"site": "c2-location",
+"map": "c1-map",
+"facts": [
+"next to City Mall",
+"2+1, 3+1 & penthouse, 67–222 m²",
+"elevator & parking",
+"energy-efficient materials",
+"double glazing",
+"built-in kitchens"
+],
+"near": [
+[
+"mall",
+"City Mall",
+"2 min walk"
+],
+[
+"uni",
+"International university",
+"5 min drive"
+],
+[
+"beach",
+"Sandy beaches",
+"7 min drive"
+],
+[
+"shop",
+"Shops, cafés, restaurants",
+"walking distance"
+]
+],
+"plans": [
+"c2std",
+"c2m",
+"cash"
+],
+"docs": [
+[
+"Presentation EN",
+"https://drive.google.com/file/d/15QdIRWlytsQHe9sJ27OgdzOMYcFAaKed/view"
+],
+[
+"Презентация RU",
+"https://drive.google.com/file/d/1-N-soKu2arqwtu7qkcbQ9KKRL2FV_Sqj/view"
+],
+[
+"Sunum TR",
+"https://drive.google.com/file/d/1KZtgzQQz4Ero0V5L4xcxYrYKw4EUwSOh/view"
+],
+[
+"Price list 2026 (PDF)",
+"https://drive.google.com/file/d/1Js_J7ta1w-NSwUv1qRnbhm7Lw5VvST2Y/view"
+]
+],
+"folders": [
+[
+"3D renders",
+"https://drive.google.com/drive/folders/1gxfGdPzKWvcw6-7ovaUWpzrJkTNhqgus"
+],
+[
+"Floor plans",
+"https://drive.google.com/drive/folders/1Fv3xXgy1VzErfJbDWGFfSWh5Lcb99VNj"
+],
+[
+"Video",
+"https://drive.google.com/drive/folders/1qeWSUBXSKYHnz4Q8NwmOKA928a6N0A_2"
+],
+[
+"Project folder",
+"https://drive.google.com/drive/folders/1-f0NvDGXZdk73G3Tv77XvIyWVg7YQ_M3"
+]
+],
+"types": [
+[
+"2+1 · type 1",
+67,
+"c2-plan-21t1"
+],
+[
+"2+1 · type 2",
+89,
+"c2-plan-21t2"
+],
+[
+"3+1",
+111,
+"c2-plan-31"
+],
+[
+"3+1 penthouse",
+222,
+"c2-plan-ph"
+]
+],
+"km": {
+"fam": 2.1,
+"emu": 2.5,
+"glap": 4.3,
+"ercan": 38.6,
+"larnaca": 38.6
+},
+"units": [
+{
+"id": "1",
+"name": "Apt 1",
+"kind": "apt",
+"type": "2+1 · type 1",
+"beds": 2,
+"baths": 1,
+"area": 67,
+"out": "3 m² balcony",
+"floor": 1,
+"plan": "c2-plan-21t1",
+"price": 84800.0,
+"status": "available"
+},
+{
+"id": "2",
+"name": "Apt 2",
+"kind": "apt",
+"type": "2+1 · type 2",
+"beds": 2,
+"baths": 1,
+"area": 89,
+"out": "5 m² balcony",
+"floor": 1,
+"plan": "c2-plan-21t2",
+"price": 112500.0,
+"status": "available"
+},
+{
+"id": "3",
+"name": "Apt 3",
+"kind": "apt",
+"type": "2+1 · type 1",
+"beds": 2,
+"baths": 1,
+"area": 67,
+"out": "3 m² balcony",
+"floor": 1,
+"plan": "c2-plan-21t1",
+"price": 84800.0,
+"status": "available"
+},
+{
+"id": "4",
+"name": "Apt 4",
+"kind": "apt",
+"type": "2+1 · type 1",
+"beds": 2,
+"baths": 1,
+"area": 67,
+"out": "3 m² balcony",
+"floor": 2,
+"plan": "c2-plan-21t1",
+"price": null,
+"status": "sold"
+},
+{
+"id": "5",
+"name": "Apt 5",
+"kind": "apt",
+"type": "2+1 · type 2",
+"beds": 2,
+"baths": 1,
+"area": 89,
+"out": "5 m² balcony",
+"floor": 2,
+"plan": "c2-plan-21t2",
+"price": 112500.0,
+"status": "available"
+},
+{
+"id": "6",
+"name": "Apt 6",
+"kind": "apt",
+"type": "2+1 · type 1",
+"beds": 2,
+"baths": 1,
+"area": 67,
+"out": "3 m² balcony",
+"floor": 2,
+"plan": "c2-plan-21t1",
+"price": 84800.0,
+"status": "available"
+},
+{
+"id": "7",
+"name": "Apt 7",
+"kind": "apt",
+"type": "2+1 · type 1",
+"beds": 2,
+"baths": 1,
+"area": 67,
+"out": "3 m² balcony",
+"floor": 3,
+"plan": "c2-plan-21t1",
+"price": 84800.0,
+"status": "available"
+},
+{
+"id": "8",
+"name": "Apt 8",
+"kind": "apt",
+"type": "2+1 · type 2",
+"beds": 2,
+"baths": 1,
+"area": 89,
+"out": "5 m² balcony",
+"floor": 3,
+"plan": "c2-plan-21t2",
+"price": 112500.0,
+"status": "available"
+},
+{
+"id": "9",
+"name": "Apt 9",
+"kind": "apt",
+"type": "2+1 · type 1",
+"beds": 2,
+"baths": 1,
+"area": 67,
+"out": "3 m² balcony",
+"floor": 3,
+"plan": "c2-plan-21t1",
+"price": 84800.0,
+"status": "available"
+},
+{
+"id": "10",
+"name": "Apt 10",
+"kind": "apt",
+"type": "3+1",
+"beds": 3,
+"baths": 1,
+"area": 111,
+"out": "12.5 m² balcony",
+"floor": 4,
+"plan": "c2-plan-31",
+"price": null,
+"status": "sold"
+},
+{
+"id": "11",
+"name": "Apt 11",
+"kind": "apt",
+"type": "3+1",
+"beds": 3,
+"baths": 1,
+"area": 111,
+"out": "12.5 m² balcony",
+"floor": 4,
+"plan": "c2-plan-31",
+"price": 140500.0,
+"status": "available"
+},
+{
+"id": "12",
+"name": "Apt 12",
+"kind": "ph",
+"type": "3+1 penthouse",
+"beds": 3,
+"baths": 2,
+"area": 222,
+"out": "40.5 + 16.8 m² roof terraces",
+"floor": 5,
+"plan": "c2-plan-ph",
+"price": 237300.0,
+"status": "available"
+}
+]
+},
+{
+"id": "c1",
+"name": "Çanakkale",
+"sub": "Residences",
+"place": "Çanakkale, Famagusta",
+"region": "Famagusta",
+"cat": "res",
+"hero": "c1-hero",
+"coords": [
+35.120071,
+33.925685
+],
+"maps": "https://maps.app.goo.gl/upXcSPFjBXXXzYUQ8",
+"keys": "+24",
+"keysNote": "24m",
+"gallery": [
+"c1-hero",
+"c1-night",
+"c1-alt",
+"c1-poster"
+],
+"interiors": [
+"c1-salon",
+"c1-ph-salon"
+],
+"site": "c1-map",
+"map": "c1-map",
+"facts": [
+"next to China Bazar",
+"12 units: 2+1, 3+1 and penthouses",
+"premium finishes",
+"close to schools, shops & healthcare"
+],
+"near": [],
+"plans": [
+"c1std",
+"c1m",
+"cash"
+],
+"docs": [
+[
+"Presentation EN",
+"https://drive.google.com/file/d/1UnZLuoNLUUCyxaRWZF0s0O4JnaKlVNIT/view"
+],
+[
+"Презентация RU",
+"https://drive.google.com/file/d/1Xp_D8rtFEGFu5aGTLBSwlGNA5RaTaIk3/view"
+],
+[
+"Sunum TR",
+"https://drive.google.com/file/d/1w31fO1-i57EKe1ISMNjlV1IBJorACR6h/view"
+],
+[
+"Price list 2026 (PDF)",
+"https://drive.google.com/file/d/1vjt29RO1-d9Kwsljkft12kI4SK9h2KaK/view"
+]
+],
+"folders": [
+[
+"Exteriors",
+"https://drive.google.com/drive/folders/14MuC4jf25UkhouesVIe4v47AJN9tfU15"
+],
+[
+"Interiors",
+"https://drive.google.com/drive/folders/1s74hrfKRBDMnJy9URGOkD6ay9Eb69cYi"
+],
+[
+"Floor plans",
+"https://drive.google.com/drive/folders/1FLY-W012ZEVCr3XSDq-w5qkG8PBW1b3D"
+],
+[
+"Site plan",
+"https://drive.google.com/drive/folders/1WaL955czu5cxrGxZBxlJvl06mxDsZAfd"
+],
+[
+"Video",
+"https://drive.google.com/drive/folders/13ODBUFrz6XqIvqFstu4GmJu9RZyxkdbr"
+]
+],
+"types": [
+[
+"2+1",
+63,
+"c1-plan-21"
+],
+[
+"3+1",
+83,
+"c1-plan-31"
+],
+[
+"2+1 penthouse",
+83,
+"c1-plan-ph21"
+],
+[
+"3+1 penthouse",
+132,
+"c1-plan-ph31"
+]
+],
+"km": {
+"fam": 1.6,
+"emu": 3.3,
+"glap": 5.0,
+"ercan": 39.3,
+"larnaca": 38.6
+},
+"units": [
+{
+"id": "1",
+"name": "Apt 1",
+"kind": "apt",
+"type": "2+1",
+"beds": 2,
+"baths": 1,
+"area": 63,
+"out": "",
+"floor": 1,
+"plan": "c1-plan-21",
+"price": null,
+"status": "sold"
+},
+{
+"id": "2",
+"name": "Apt 2",
+"kind": "apt",
+"type": "3+1",
+"beds": 3,
+"baths": 1,
+"area": 83,
+"out": "",
+"floor": 1,
+"plan": "c1-plan-31",
+"price": 104750.0,
+"status": "available"
+},
+{
+"id": "3",
+"name": "Apt 3",
+"kind": "apt",
+"type": "2+1",
+"beds": 2,
+"baths": 1,
+"area": 63,
+"out": "",
+"floor": 1,
+"plan": "c1-plan-21",
+"price": null,
+"status": "sold"
+},
+{
+"id": "4",
+"name": "Apt 4",
+"kind": "apt",
+"type": "2+1",
+"beds": 2,
+"baths": 1,
+"area": 63,
+"out": "",
+"floor": 2,
+"plan": "c1-plan-21",
+"price": 79550.0,
+"status": "available"
+},
+{
+"id": "5",
+"name": "Apt 5",
+"kind": "apt",
+"type": "3+1",
+"beds": 3,
+"baths": 1,
+"area": 83,
+"out": "",
+"floor": 2,
+"plan": "c1-plan-31",
+"price": null,
+"status": "sold"
+},
+{
+"id": "6",
+"name": "Apt 6",
+"kind": "apt",
+"type": "2+1",
+"beds": 2,
+"baths": 1,
+"area": 63,
+"out": "",
+"floor": 2,
+"plan": "c1-plan-21",
+"price": null,
+"status": "sold"
+},
+{
+"id": "7",
+"name": "Apt 7",
+"kind": "apt",
+"type": "2+1",
+"beds": 2,
+"baths": 1,
+"area": 63,
+"out": "",
+"floor": 3,
+"plan": "c1-plan-21",
+"price": null,
+"status": "sold"
+},
+{
+"id": "8",
+"name": "Apt 8",
+"kind": "apt",
+"type": "3+1",
+"beds": 3,
+"baths": 1,
+"area": 83,
+"out": "",
+"floor": 3,
+"plan": "c1-plan-31",
+"price": 105800.0,
+"status": "available"
+},
+{
+"id": "9",
+"name": "Apt 9",
+"kind": "apt",
+"type": "2+1",
+"beds": 2,
+"baths": 1,
+"area": 63,
+"out": "",
+"floor": 3,
+"plan": "c1-plan-21",
+"price": 80600.0,
+"status": "available"
+},
+{
+"id": "10",
+"name": "Apt 10",
+"kind": "ph",
+"type": "2+1 penthouse",
+"beds": 2,
+"baths": 1,
+"area": 83,
+"out": "22 m² roof terrace",
+"floor": 4,
+"plan": "c1-plan-ph21",
+"price": 113000.0,
+"status": "available"
+},
+{
+"id": "11",
+"name": "Apt 11",
+"kind": "ph",
+"type": "2+1 penthouse",
+"beds": 2,
+"baths": 1,
+"area": 83,
+"out": "22 m² roof terrace",
+"floor": 4,
+"plan": "c1-plan-ph21",
+"price": 113000.0,
+"status": "available"
+},
+{
+"id": "12",
+"name": "Apt 12",
+"kind": "ph",
+"type": "3+1 penthouse",
+"beds": 3,
+"baths": 2,
+"area": 132,
+"out": "32 m² roof terrace",
+"floor": 5,
+"plan": "c1-plan-ph31",
+"price": 185500.0,
+"status": "available"
+}
+]
+},
+{
+"id": "vel",
+"name": "The Velaris",
+"sub": "Villas & residences",
+"place": "Boğaz, İskele",
+"region": "İskele",
+"cat": "res",
+"hero": "vel-front",
+"coords": [
+35.3253088,
+33.9605105
+],
+"maps": "https://maps.app.goo.gl/3NkXrUgaiRCqhHE18",
+"keys": "2026-01-06",
+"keysNote": "ready",
+"gallery": [
+"vel-front",
+"vel-street",
+"vel-roof",
+"vel-hero",
+"vel-night",
+"vel-night2",
+"vel-site"
+],
+"interiors": [
+"vel-salon",
+"vel-kitchen",
+"vel-bed"
+],
+"site": "vel-site",
+"map": "cyprus",
+"facts": [
+"700 m from the sea",
+"restaurant, bar, pools, sauna, gym, beauty salon",
+"children's playground",
+"underfloor heating, granite worktops",
+"optional private pool & BBQ area (villas)",
+"close to marina, beaches, schools"
+],
+"near": [
+[
+"beach",
+"Sea",
+"700 m"
+],
+[
+"marina",
+"Yacht marina",
+"nearby"
+]
+],
+"plans": [
+"velstd",
+"cash"
+],
+"docs": [
+[
+"Villa layout EN",
+"https://drive.google.com/file/d/1_JA07tPB2xG0vIDPOUYgEfSSK_q6F2QI/view"
+],
+[
+"Планировка виллы RU",
+"https://drive.google.com/file/d/1IfGh9laNwgZWPlJCxsOy1Cn17wIXn8WL/view"
+],
+[
+"Villa planı TR",
+"https://drive.google.com/file/d/1dxprm606jI-L_6wVelpoDnlC4bcNkEk7/view"
+],
+[
+"Villas description",
+"https://drive.google.com/file/d/1cr9aVjevYHYn6ws2um9eY6QamT09XSde/view"
+],
+[
+"Interiors concept video",
+"https://drive.google.com/file/d/1py7ry3tEfq5TMaMPjJDp_vixTdD6KuOM/view"
+]
+],
+"folders": [
+[
+"Exteriors",
+"https://drive.google.com/drive/folders/1RhzozimDiYZoI3Oe3V5-jFzrtxV0_QVb"
+],
+[
+"Interiors",
+"https://drive.google.com/drive/folders/1kt1DSRxFACLkmX4UCSIaUllLXZdK10iN"
+],
+[
+"Project folder",
+"https://drive.google.com/drive/folders/1sZVy32ZAq70Om_fPqh_CiiAS0gKLdsrJ"
+]
+],
+"types": [
+[
+"3+1 villa",
+210,
+"vel-villa-plan"
+],
+[
+"2+1 apartment",
+80,
+"vel-site"
+],
+[
+"1+1 penthouse",
+65,
+"vel-site"
+]
+],
+"km": {
+"longbeach": 2.2,
+"isk": 7.6,
+"fam": 22.3,
+"ercan": 46.2,
+"larnaca": 58.6
+},
+"units": [
+{
+"id": "V1",
+"name": "Villa 1",
+"kind": "villa",
+"type": "3+1 villa",
+"beds": 3,
+"baths": 3,
+"area": 210,
+"out": "35 m² + Full roof terrace 85 m²",
+"land": 404,
+"plan": "vel-villa-plan",
+"price": null,
+"status": "sold"
+},
+{
+"id": "V2",
+"name": "Villa 2",
+"kind": "villa",
+"type": "3+1 villa",
+"beds": 3,
+"baths": 3,
+"area": 210,
+"out": "35 m² + Full roof terrace 85 m²",
+"land": 400,
+"plan": "vel-villa-plan",
+"price": 462000.0,
+"status": "available"
+},
+{
+"id": "V3",
+"name": "Villa 3",
+"kind": "villa",
+"type": "3+1 villa",
+"beds": 3,
+"baths": 3,
+"area": 210,
+"out": "35 m² + Full roof terrace 85 m²",
+"land": 405,
+"plan": "vel-villa-plan",
+"price": 465000.0,
+"status": "available"
+},
+{
+"id": "V4",
+"name": "Villa 4",
+"kind": "villa",
+"type": "3+1 villa",
+"beds": 3,
+"baths": 3,
+"area": 210,
+"out": "35 m² + Full roof terrace 85 m²",
+"land": 420,
+"plan": "vel-villa-plan",
+"price": 472000.0,
+"status": "available"
+},
+{
+"id": "V5",
+"name": "Villa 5",
+"kind": "villa",
+"type": "3+1 villa",
+"beds": 3,
+"baths": 3,
+"area": 210,
+"out": "35 m² + Full roof terrace 85 m²",
+"land": 436,
+"plan": "vel-villa-plan",
+"price": 480000.0,
+"status": "available"
+},
+{
+"id": "V6",
+"name": "Villa 6",
+"kind": "villa",
+"type": "3+1 villa",
+"beds": 3,
+"baths": 3,
+"area": 210,
+"out": "35 m² + Full roof terrace 85 m²",
+"land": 452,
+"plan": "vel-villa-plan",
+"price": 490000.0,
+"status": "available"
+},
+{
+"id": "V7",
+"name": "Villa 7",
+"kind": "villa",
+"type": "3+1 villa",
+"beds": 3,
+"baths": 3,
+"area": 210,
+"out": "35 m² + Full roof terrace 85 m²",
+"land": 496,
+"plan": "vel-villa-plan",
+"price": 500000.0,
+"status": "available"
+},
+{
+"id": "V8",
+"name": "Villa 8",
+"kind": "villa",
+"type": "3+1 villa",
+"beds": 3,
+"baths": 3,
+"area": 210,
+"out": "35 m² + Full roof terrace 85 m²",
+"land": 402,
+"plan": "vel-villa-plan",
+"price": null,
+"status": "sold"
+},
+{
+"id": "V9",
+"name": "Villa 9",
+"kind": "villa",
+"type": "3+1 villa",
+"beds": 3,
+"baths": 3,
+"area": 210,
+"out": "35 m² + Full roof terrace 85 m²",
+"land": 408,
+"plan": "vel-villa-plan",
+"price": null,
+"status": "sold"
+},
+{
+"id": "V10",
+"name": "Villa 10",
+"kind": "villa",
+"type": "3+1 villa",
+"beds": 3,
+"baths": 3,
+"area": 210,
+"out": "35 m² + Full roof terrace 85 m²",
+"land": 416,
+"plan": "vel-villa-plan",
+"price": null,
+"status": "sold"
+},
+{
+"id": "V11",
+"name": "Villa 11",
+"kind": "villa",
+"type": "3+1 villa",
+"beds": 3,
+"baths": 3,
+"area": 210,
+"out": "35 m² + Full roof terrace 85 m²",
+"land": 422,
+"plan": "vel-villa-plan",
+"price": 473000.0,
+"status": "available"
+},
+{
+"id": "V12",
+"name": "Villa 12",
+"kind": "villa",
+"type": "3+1 villa",
+"beds": 3,
+"baths": 3,
+"area": 210,
+"out": "35 m² + Full roof terrace 85 m²",
+"land": 423,
+"plan": "vel-villa-plan",
+"price": 473000.0,
+"status": "available"
+},
+{
+"id": "V13",
+"name": "Villa 13",
+"kind": "villa",
+"type": "3+1 villa",
+"beds": 3,
+"baths": 3,
+"area": 210,
+"out": "35 m² + Full roof terrace 85 m²",
+"land": 431,
+"plan": "vel-villa-plan",
+"price": 478000.0,
+"status": "available"
+},
+{
+"id": "A1-3",
+"name": "A1-3",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Green area",
+"block": "A1",
+"floor": 3,
+"plan": "vel-site",
+"price": 143500.0,
+"status": "available"
+},
+{
+"id": "A1-4",
+"name": "A1-4",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Green area",
+"block": "A1",
+"floor": 4,
+"plan": "vel-site",
+"price": 143500.0,
+"status": "available"
+},
+{
+"id": "A2-3",
+"name": "A2-3",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Green area",
+"block": "A2",
+"floor": 3,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "A2-4",
+"name": "A2-4",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Green area",
+"block": "A2",
+"floor": 4,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "A3-3",
+"name": "A3-3",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Pool view",
+"block": "A3",
+"floor": 3,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "A3-4",
+"name": "A3-4",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Pool view",
+"block": "A3",
+"floor": 4,
+"plan": "vel-site",
+"price": 143500.0,
+"status": "available"
+},
+{
+"id": "A4-3",
+"name": "A4-3",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Pool view",
+"block": "A4",
+"floor": 3,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "A4-4",
+"name": "A4-4",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Pool view",
+"block": "A4",
+"floor": 4,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "A5-3",
+"name": "A5-3",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Pool view",
+"block": "A5",
+"floor": 3,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "A5-4",
+"name": "A5-4",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Pool view",
+"block": "A5",
+"floor": 4,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "A6-3",
+"name": "A6-3",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Pool view",
+"block": "A6",
+"floor": 3,
+"plan": "vel-site",
+"price": 143500.0,
+"status": "available"
+},
+{
+"id": "A6-4",
+"name": "A6-4",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Pool view",
+"block": "A6",
+"floor": 4,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "B1-3",
+"name": "B1-3",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Green area",
+"block": "B1",
+"floor": 3,
+"plan": "vel-site",
+"price": 143500.0,
+"status": "available"
+},
+{
+"id": "B1-4",
+"name": "B1-4",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Green area",
+"block": "B1",
+"floor": 4,
+"plan": "vel-site",
+"price": 143500.0,
+"status": "available"
+},
+{
+"id": "B2-3",
+"name": "B2-3",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Green area",
+"block": "B2",
+"floor": 3,
+"plan": "vel-site",
+"price": 143500.0,
+"status": "available"
+},
+{
+"id": "B2-4",
+"name": "B2-4",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Green area",
+"block": "B2",
+"floor": 4,
+"plan": "vel-site",
+"price": 143500.0,
+"status": "available"
+},
+{
+"id": "B3-3",
+"name": "B3-3",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Green area",
+"block": "B3",
+"floor": 3,
+"plan": "vel-site",
+"price": 143500.0,
+"status": "available"
+},
+{
+"id": "B3-4",
+"name": "B3-4",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Green area",
+"block": "B3",
+"floor": 4,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "B4-3",
+"name": "B4-3",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Pool view",
+"block": "B4",
+"floor": 3,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "B4-4",
+"name": "B4-4",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Pool view",
+"block": "B4",
+"floor": 4,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "B5-3",
+"name": "B5-3",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Pool view",
+"block": "B5",
+"floor": 3,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "B5-4",
+"name": "B5-4",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Pool view",
+"block": "B5",
+"floor": 4,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "B6-3",
+"name": "B6-3",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Pool view",
+"block": "B6",
+"floor": 3,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "B6-4",
+"name": "B6-4",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Pool view",
+"block": "B6",
+"floor": 4,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "B7-3",
+"name": "B7-3",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Pool view",
+"block": "B7",
+"floor": 3,
+"plan": "vel-site",
+"price": 147500.0,
+"status": "available"
+},
+{
+"id": "B7-4",
+"name": "B7-4",
+"kind": "ph",
+"type": "1+1 penthouse",
+"beds": 1,
+"baths": 1,
+"area": 65,
+"out": "17 m² + Full roof terrace 65 m²",
+"view": "Pool view",
+"block": "B7",
+"floor": 4,
+"plan": "vel-site",
+"price": 147500.0,
+"status": "available"
+},
+{
+"id": "A1-1",
+"name": "A1-1",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Green area",
+"block": "A1",
+"floor": 1,
+"plan": "vel-site",
+"price": 184500.0,
+"status": "available"
+},
+{
+"id": "A1-2",
+"name": "A1-2",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Green area",
+"block": "A1",
+"floor": 2,
+"plan": "vel-site",
+"price": 184500.0,
+"status": "available"
+},
+{
+"id": "A2-1",
+"name": "A2-1",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Green area",
+"block": "A2",
+"floor": 1,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "A2-2",
+"name": "A2-2",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Green area",
+"block": "A2",
+"floor": 2,
+"plan": "vel-site",
+"price": 184500.0,
+"status": "available"
+},
+{
+"id": "A3-1",
+"name": "A3-1",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "A3",
+"floor": 1,
+"plan": "vel-site",
+"price": 184500.0,
+"status": "available"
+},
+{
+"id": "A3-2",
+"name": "A3-2",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "A3",
+"floor": 2,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "A4-1",
+"name": "A4-1",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "A4",
+"floor": 1,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "A4-2",
+"name": "A4-2",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "A4",
+"floor": 2,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "A5-1",
+"name": "A5-1",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "A5",
+"floor": 1,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "A5-2",
+"name": "A5-2",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "A5",
+"floor": 2,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "A6-1",
+"name": "A6-1",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "A6",
+"floor": 1,
+"plan": "vel-site",
+"price": 184500.0,
+"status": "available"
+},
+{
+"id": "A6-2",
+"name": "A6-2",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "A6",
+"floor": 2,
+"plan": "vel-site",
+"price": 184500.0,
+"status": "available"
+},
+{
+"id": "B1-1",
+"name": "B1-1",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Green area",
+"block": "B1",
+"floor": 1,
+"plan": "vel-site",
+"price": 184500.0,
+"status": "available"
+},
+{
+"id": "B1-2",
+"name": "B1-2",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Green area",
+"block": "B1",
+"floor": 2,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "B2-1",
+"name": "B2-1",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Green area",
+"block": "B2",
+"floor": 1,
+"plan": "vel-site",
+"price": 184500.0,
+"status": "available"
+},
+{
+"id": "B2-2",
+"name": "B2-2",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Green area",
+"block": "B2",
+"floor": 2,
+"plan": "vel-site",
+"price": 184500.0,
+"status": "available"
+},
+{
+"id": "B3-1",
+"name": "B3-1",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "B3",
+"floor": 1,
+"plan": "vel-site",
+"price": 184500.0,
+"status": "available"
+},
+{
+"id": "B3-2",
+"name": "B3-2",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "B3",
+"floor": 2,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "B4-1",
+"name": "B4-1",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "B4",
+"floor": 1,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "B4-2",
+"name": "B4-2",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "B4",
+"floor": 2,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "B5-1",
+"name": "B5-1",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "B5",
+"floor": 1,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "B5-2",
+"name": "B5-2",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "B5",
+"floor": 2,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "B6-1",
+"name": "B6-1",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "B6",
+"floor": 1,
+"plan": "vel-site",
+"price": 184500.0,
+"status": "available"
+},
+{
+"id": "B6-2",
+"name": "B6-2",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "B6",
+"floor": 2,
+"plan": "vel-site",
+"price": null,
+"status": "sold"
+},
+{
+"id": "B7-1",
+"name": "B7-1",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "B7",
+"floor": 1,
+"plan": "vel-site",
+"price": 188500.0,
+"status": "available"
+},
+{
+"id": "B7-2",
+"name": "B7-2",
+"kind": "apt",
+"type": "2+1 apartment",
+"beds": 2,
+"baths": 1,
+"area": 80,
+"out": "6 m² + Private garden 15 m²",
+"view": "Pool view",
+"block": "B7",
+"floor": 2,
+"plan": "vel-site",
+"price": 188500.0,
+"status": "available"
+}
+]
+},
+{
+"id": "duz",
+"name": "Düzova",
+"sub": "Land plots",
+"place": "Düzova, Lefkoşa",
+"region": "Lefkoşa",
+"cat": "land",
+"hero": "duz-plan",
+"coords": [
+35.2137299,
+33.5448837
+],
+"maps": "https://maps.app.goo.gl/w11UtRbSd3gpZAXk9",
+"keys": null,
+"keysNote": "plot",
+"gallery": [
+"duz-plan",
+"duz-alt"
+],
+"interiors": [],
+"site": "duz-plan",
+"map": "cyprus",
+"facts": [
+"near the Lefkoşa–Gazimağusa main road",
+"plots from 525 m²",
+"30% down, 70% over 36 months"
+],
+"near": [],
+"plans": [
+"duzstd",
+"cash"
+],
+"docs": [
+[
+"Price list (PDF)",
+"https://drive.google.com/file/d/1X1BcNzjccjWdqv_RGXfPSlfnYn0f-Icl/view"
+],
+[
+"Reel video",
+"https://drive.google.com/file/d/1tdgkMC-rMtr08N3hgvy433PDxhSbhsrD/view"
+]
+],
+"folders": [
+[
+"Project folder",
+"https://drive.google.com/drive/folders/1GxzCEqZJKprhcbY3vSbQ4qqhMnflqmZh"
+]
+],
+"types": [],
+"km": {
+"ercan": 7.9,
+"nic": 17.0,
+"kyr": 24.9,
+"fam": 37.4,
+"larnaca": 38.4
+},
+"units": [
+{
+"id": "1",
+"name": "Plot 1",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "2",
+"name": "Plot 2",
+"kind": "plot",
+"type": "Land plot",
+"area": 528.75,
+"price": 55519,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "3",
+"name": "Plot 3",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "4",
+"name": "Plot 4",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "5",
+"name": "Plot 5",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.93,
+"price": 55643,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "6",
+"name": "Plot 6",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "7",
+"name": "Plot 7",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "8",
+"name": "Plot 8",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "9",
+"name": "Plot 9",
+"kind": "plot",
+"type": "Land plot",
+"area": 527.69,
+"price": 55407,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "10",
+"name": "Plot 10",
+"kind": "plot",
+"type": "Land plot",
+"area": 528.93,
+"price": 55538,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "11",
+"name": "Plot 11",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "12",
+"name": "Plot 12",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.77,
+"price": 55626,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "13",
+"name": "Plot 13",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "14",
+"name": "Plot 14",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "15",
+"name": "Plot 15",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.75,
+"price": 55309,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "16",
+"name": "Plot 16",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.75,
+"price": 55309,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "17",
+"name": "Plot 17",
+"kind": "plot",
+"type": "Land plot",
+"area": 540.52,
+"price": 56755,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "18",
+"name": "Plot 18",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "19",
+"name": "Plot 19",
+"kind": "plot",
+"type": "Land plot",
+"area": 525.15,
+"price": 55141,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "20",
+"name": "Plot 20",
+"kind": "plot",
+"type": "Land plot",
+"area": 580.91,
+"price": 60996,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "21",
+"name": "Plot 21",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "22",
+"name": "Plot 22",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "23",
+"name": "Plot 23",
+"kind": "plot",
+"type": "Land plot",
+"area": 569.63,
+"price": 59811,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "24",
+"name": "Plot 24",
+"kind": "plot",
+"type": "Land plot",
+"area": 555.4,
+"price": 58317,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "25",
+"name": "Plot 25",
+"kind": "plot",
+"type": "Land plot",
+"area": 595.2,
+"price": 62496,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "26",
+"name": "Plot 26",
+"kind": "plot",
+"type": "Land plot",
+"area": 547.32,
+"price": 57469,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "27",
+"name": "Plot 27",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "28",
+"name": "Plot 28",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "29",
+"name": "Plot 29",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "30",
+"name": "Plot 30",
+"kind": "plot",
+"type": "Land plot",
+"area": 709.14,
+"price": 74460,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "31",
+"name": "Plot 31",
+"kind": "plot",
+"type": "Land plot",
+"area": 562.01,
+"price": 59011,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "32",
+"name": "Plot 32",
+"kind": "plot",
+"type": "Land plot",
+"area": 562.39,
+"price": 59051,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "33",
+"name": "Plot 33",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "34",
+"name": "Plot 34",
+"kind": "plot",
+"type": "Land plot",
+"area": 555.04,
+"price": 58279,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "35",
+"name": "Plot 35",
+"kind": "plot",
+"type": "Land plot",
+"area": null,
+"price": null,
+"status": "sold",
+"plan": "duz-plan"
+},
+{
+"id": "36",
+"name": "Plot 36",
+"kind": "plot",
+"type": "Land plot",
+"area": 525.57,
+"price": 55185,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "37",
+"name": "Plot 37",
+"kind": "plot",
+"type": "Land plot",
+"area": 525.57,
+"price": 55185,
+"status": "available",
+"plan": "duz-plan"
+},
+{
+"id": "38",
+"name": "Plot 38",
+"kind": "plot",
+"type": "Land plot",
+"area": 819.42,
+"price": 86039,
+"status": "available",
+"plan": "duz-plan"
+}
+]
+},
+{
+"id": "dor",
+"name": "Dörtyol",
+"sub": "Land plots",
+"place": "Dörtyol, Gazimağusa",
+"region": "Famagusta",
+"cat": "land",
+"hero": "dor-plan",
+"coords": [
+35.1462603,
+33.7488319
+],
+"maps": "https://maps.app.goo.gl/bSpAUoeXKu34StoR6",
+"keys": null,
+"keysNote": "plot",
+"gallery": [
+"dor-plan"
+],
+"interiors": [],
+"site": "dor-plan",
+"map": "cyprus",
+"facts": [
+"plots from 525 m²",
+"stage 2 coming soon"
+],
+"near": [],
+"plans": [
+"cash",
+"custom36"
+],
+"docs": [],
+"folders": [],
+"types": [],
+"km": {
+"fam": 17.7,
+"emu": 14.5,
+"ercan": 23.0,
+"nic": 35.1,
+"larnaca": 32.2
+},
+"units": [
+{
+"id": "1",
+"name": "Plot 1",
+"kind": "plot",
+"type": "Land plot",
+"area": 531.98,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "2",
+"name": "Plot 2",
+"kind": "plot",
+"type": "Land plot",
+"area": 587.11,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "3",
+"name": "Plot 3",
+"kind": "plot",
+"type": "Land plot",
+"area": 659.41,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "4",
+"name": "Plot 4",
+"kind": "plot",
+"type": "Land plot",
+"area": 731.67,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "5",
+"name": "Plot 5",
+"kind": "plot",
+"type": "Land plot",
+"area": 531.78,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "6",
+"name": "Plot 6",
+"kind": "plot",
+"type": "Land plot",
+"area": 537.27,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "7",
+"name": "Plot 7",
+"kind": "plot",
+"type": "Land plot",
+"area": 532.5,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "8",
+"name": "Plot 8",
+"kind": "plot",
+"type": "Land plot",
+"area": 532.5,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "9",
+"name": "Plot 9",
+"kind": "plot",
+"type": "Land plot",
+"area": 532.5,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "10",
+"name": "Plot 10",
+"kind": "plot",
+"type": "Land plot",
+"area": 532.27,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "11",
+"name": "Plot 11",
+"kind": "plot",
+"type": "Land plot",
+"area": 532.1,
+"price": 45300,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "12",
+"name": "Plot 12",
+"kind": "plot",
+"type": "Land plot",
+"area": 623.85,
+"price": 53100,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "13",
+"name": "Plot 13",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.84,
+"price": 44800,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "14",
+"name": "Plot 14",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.84,
+"price": 44800,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "15",
+"name": "Plot 15",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.84,
+"price": 44800,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "16",
+"name": "Plot 16",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.84,
+"price": 44800,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "17",
+"name": "Plot 17",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.84,
+"price": 44800,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "18",
+"name": "Plot 18",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.84,
+"price": 44800,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "19",
+"name": "Plot 19",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.84,
+"price": 44800,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "20",
+"name": "Plot 20",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.84,
+"price": 44800,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "21",
+"name": "Plot 21",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.53,
+"price": 44800,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "22",
+"name": "Plot 22",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.53,
+"price": 44800,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "23",
+"name": "Plot 23",
+"kind": "plot",
+"type": "Land plot",
+"area": 528.26,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "24",
+"name": "Plot 24",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.11,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "25",
+"name": "Plot 25",
+"kind": "plot",
+"type": "Land plot",
+"area": 528.26,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "26",
+"name": "Plot 26",
+"kind": "plot",
+"type": "Land plot",
+"area": 528.26,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "27",
+"name": "Plot 27",
+"kind": "plot",
+"type": "Land plot",
+"area": 533.48,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "28",
+"name": "Plot 28",
+"kind": "plot",
+"type": "Land plot",
+"area": 552.3,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "29",
+"name": "Plot 29",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.11,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "30",
+"name": "Plot 30",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.11,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "31",
+"name": "Plot 31",
+"kind": "plot",
+"type": "Land plot",
+"area": 611.57,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "32",
+"name": "Plot 32",
+"kind": "plot",
+"type": "Land plot",
+"area": 528.26,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "33",
+"name": "Plot 33",
+"kind": "plot",
+"type": "Land plot",
+"area": 661.86,
+"price": 56300,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "34",
+"name": "Plot 34",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.62,
+"price": 44800,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "35",
+"name": "Plot 35",
+"kind": "plot",
+"type": "Land plot",
+"area": 580.89,
+"price": 49400,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "36",
+"name": "Plot 36",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.28,
+"price": 44750,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "37",
+"name": "Plot 37",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.81,
+"price": 44800,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "38",
+"name": "Plot 38",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.81,
+"price": 44800,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "39",
+"name": "Plot 39",
+"kind": "plot",
+"type": "Land plot",
+"area": 528.82,
+"price": 45000,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "40",
+"name": "Plot 40",
+"kind": "plot",
+"type": "Land plot",
+"area": 528.82,
+"price": 45000,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "41",
+"name": "Plot 41",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.96,
+"price": 44800,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "42",
+"name": "Plot 42",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.96,
+"price": 44800,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "43",
+"name": "Plot 43",
+"kind": "plot",
+"type": "Land plot",
+"area": 543.42,
+"price": 46200,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "44",
+"name": "Plot 44",
+"kind": "plot",
+"type": "Land plot",
+"area": 543.42,
+"price": 46200,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "45",
+"name": "Plot 45",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": 45000,
+"status": "available",
+"plan": "dor-plan"
+},
+{
+"id": "46",
+"name": "Plot 46",
+"kind": "plot",
+"type": "Land plot",
+"area": 525.03,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "47",
+"name": "Plot 47",
+"kind": "plot",
+"type": "Land plot",
+"area": 576.38,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "48",
+"name": "Plot 48",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.11,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "49",
+"name": "Plot 49",
+"kind": "plot",
+"type": "Land plot",
+"area": 571.01,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "50",
+"name": "Plot 50",
+"kind": "plot",
+"type": "Land plot",
+"area": 548.66,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "51",
+"name": "Plot 51",
+"kind": "plot",
+"type": "Land plot",
+"area": 595.92,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "52",
+"name": "Plot 52",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "53",
+"name": "Plot 53",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "54",
+"name": "Plot 54",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "55",
+"name": "Plot 55",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "56",
+"name": "Plot 56",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "57",
+"name": "Plot 57",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "58",
+"name": "Plot 58",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "59",
+"name": "Plot 59",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "60",
+"name": "Plot 60",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "61",
+"name": "Plot 61",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "62",
+"name": "Plot 62",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "soon",
+"plan": "dor-plan"
+},
+{
+"id": "63",
+"name": "Plot 63",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "64",
+"name": "Plot 64",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "65",
+"name": "Plot 65",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "66",
+"name": "Plot 66",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "67",
+"name": "Plot 67",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "68",
+"name": "Plot 68",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "69",
+"name": "Plot 69",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "70",
+"name": "Plot 70",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "71",
+"name": "Plot 71",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "72",
+"name": "Plot 72",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "73",
+"name": "Plot 73",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "74",
+"name": "Plot 74",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "75",
+"name": "Plot 75",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "76",
+"name": "Plot 76",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "77",
+"name": "Plot 77",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "78",
+"name": "Plot 78",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "79",
+"name": "Plot 79",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "80",
+"name": "Plot 80",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "81",
+"name": "Plot 81",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "82",
+"name": "Plot 82",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "83",
+"name": "Plot 83",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "84",
+"name": "Plot 84",
+"kind": "plot",
+"type": "Land plot",
+"area": 529.0,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "85",
+"name": "Plot 85",
+"kind": "plot",
+"type": "Land plot",
+"area": 525.03,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "86",
+"name": "Plot 86",
+"kind": "plot",
+"type": "Land plot",
+"area": 576.38,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "87",
+"name": "Plot 87",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.11,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "88",
+"name": "Plot 88",
+"kind": "plot",
+"type": "Land plot",
+"area": 526.11,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "89",
+"name": "Plot 89",
+"kind": "plot",
+"type": "Land plot",
+"area": 571.01,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "90",
+"name": "Plot 90",
+"kind": "plot",
+"type": "Land plot",
+"area": 548.66,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+},
+{
+"id": "91",
+"name": "Plot 91",
+"kind": "plot",
+"type": "Land plot",
+"area": 595.92,
+"price": null,
+"status": "sold",
+"plan": "dor-plan"
+}
+]
+},
+{
+"id": "baf",
+"name": "Bafra",
+"sub": "Land plots",
+"place": "Bafra, İskele",
+"region": "İskele",
+"cat": "land",
+"hero": "baf-plan",
+"coords": [
+35.3726,
+34.039804
+],
+"maps": "https://maps.app.goo.gl/dRjMujvjuf5cMFuG9",
+"keys": null,
+"keysNote": "plot",
+"gallery": [
+"baf-plan"
+],
+"interiors": [],
+"site": "baf-plan",
+"map": "cyprus",
+"facts": [
+"Bafra tourism zone",
+"plots from 615 m²"
+],
+"near": [],
+"plans": [
+"cash",
+"custom36"
+],
+"docs": [],
+"folders": [],
+"types": [],
+"km": {
+"longbeach": 10.7,
+"isk": 16.5,
+"fam": 28.9,
+"ercan": 55.0,
+"larnaca": 67.0
+},
+"units": [
+{
+"id": "1",
+"name": "Plot 1",
+"kind": "plot",
+"type": "Land plot",
+"area": 923.0,
+"price": null,
+"status": "sold",
+"plan": "baf-plan"
+},
+{
+"id": "2",
+"name": "Plot 2",
+"kind": "plot",
+"type": "Land plot",
+"area": 643.0,
+"price": null,
+"status": "sold",
+"plan": "baf-plan"
+},
+{
+"id": "3",
+"name": "Plot 3",
+"kind": "plot",
+"type": "Land plot",
+"area": 642.0,
+"price": 96300,
+"status": "available",
+"plan": "baf-plan"
+},
+{
+"id": "4",
+"name": "Plot 4",
+"kind": "plot",
+"type": "Land plot",
+"area": 640.0,
+"price": 96000,
+"status": "available",
+"plan": "baf-plan"
+},
+{
+"id": "5",
+"name": "Plot 5",
+"kind": "plot",
+"type": "Land plot",
+"area": 647.0,
+"price": null,
+"status": "sold",
+"plan": "baf-plan"
+},
+{
+"id": "6",
+"name": "Plot 6",
+"kind": "plot",
+"type": "Land plot",
+"area": 919.0,
+"price": 137850,
+"status": "available",
+"plan": "baf-plan"
+},
+{
+"id": "7",
+"name": "Plot 7",
+"kind": "plot",
+"type": "Land plot",
+"area": 655.0,
+"price": 98250,
+"status": "available",
+"plan": "baf-plan"
+},
+{
+"id": "8",
+"name": "Plot 8",
+"kind": "plot",
+"type": "Land plot",
+"area": 649.0,
+"price": null,
+"status": "sold",
+"plan": "baf-plan"
+},
+{
+"id": "9",
+"name": "Plot 9",
+"kind": "plot",
+"type": "Land plot",
+"area": 679.0,
+"price": 101850,
+"status": "available",
+"plan": "baf-plan"
+},
+{
+"id": "10",
+"name": "Plot 10",
+"kind": "plot",
+"type": "Land plot",
+"area": 642.0,
+"price": null,
+"status": "sold",
+"plan": "baf-plan"
+},
+{
+"id": "11",
+"name": "Plot 11",
+"kind": "plot",
+"type": "Land plot",
+"area": 1122.0,
+"price": 168300,
+"status": "available",
+"plan": "baf-plan"
+},
+{
+"id": "12",
+"name": "Plot 12",
+"kind": "plot",
+"type": "Land plot",
+"area": 1082.0,
+"price": 162300,
+"status": "available",
+"plan": "baf-plan"
+},
+{
+"id": "13",
+"name": "Plot 13",
+"kind": "plot",
+"type": "Land plot",
+"area": 1140.0,
+"price": null,
+"status": "sold",
+"plan": "baf-plan"
+},
+{
+"id": "14",
+"name": "Plot 14",
+"kind": "plot",
+"type": "Land plot",
+"area": 1197.0,
+"price": 179550,
+"status": "available",
+"plan": "baf-plan"
+},
+{
+"id": "15",
+"name": "Plot 15",
+"kind": "plot",
+"type": "Land plot",
+"area": 906.0,
+"price": null,
+"status": "sold",
+"plan": "baf-plan"
+},
+{
+"id": "16",
+"name": "Plot 16",
+"kind": "plot",
+"type": "Land plot",
+"area": 760.0,
+"price": null,
+"status": "sold",
+"plan": "baf-plan"
+},
+{
+"id": "17",
+"name": "Plot 17",
+"kind": "plot",
+"type": "Land plot",
+"area": 2875.0,
+"price": null,
+"status": "sold",
+"plan": "baf-plan"
+},
+{
+"id": "18",
+"name": "Plot 18",
+"kind": "plot",
+"type": "Land plot",
+"area": 1021.0,
+"price": 153150,
+"status": "available",
+"plan": "baf-plan"
+},
+{
+"id": "19",
+"name": "Plot 19",
+"kind": "plot",
+"type": "Land plot",
+"area": 875.0,
+"price": 131250,
+"status": "available",
+"plan": "baf-plan"
+},
+{
+"id": "20",
+"name": "Plot 20",
+"kind": "plot",
+"type": "Land plot",
+"area": 615.0,
+"price": null,
+"status": "soon",
+"plan": "baf-plan"
+},
+{
+"id": "21",
+"name": "Plot 21",
+"kind": "plot",
+"type": "Land plot",
+"area": 634.0,
+"price": 95100,
+"status": "available",
+"plan": "baf-plan"
+},
+{
+"id": "22",
+"name": "Plot 22",
+"kind": "plot",
+"type": "Land plot",
+"area": 622.0,
+"price": null,
+"status": "sold",
+"plan": "baf-plan"
+},
+{
+"id": "23",
+"name": "Plot 23",
+"kind": "plot",
+"type": "Land plot",
+"area": 714.0,
+"price": 107100,
+"status": "available",
+"plan": "baf-plan"
+},
+{
+"id": "24",
+"name": "Plot 24",
+"kind": "plot",
+"type": "Land plot",
+"area": 712.0,
+"price": null,
+"status": "sold",
+"plan": "baf-plan"
+},
+{
+"id": "25",
+"name": "Plot 25",
+"kind": "plot",
+"type": "Land plot",
+"area": 636.0,
+"price": null,
+"status": "sold",
+"plan": "baf-plan"
+}
+]
+}
+]
+}
